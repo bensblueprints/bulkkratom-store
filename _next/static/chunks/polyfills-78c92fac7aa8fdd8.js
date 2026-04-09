@@ -1,0 +1,1 @@
+{"id":"/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js","path":"/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js","sha":"17933ab2cc34f98e2f95b10a47a164eac892254f","mime_type":"application/javascript","size":91381,"site_id":"c7750b63-7c55-49c4-9094-2515e7dddf6a","deploy_id":"697d15fbcba0de7c701c5676"}

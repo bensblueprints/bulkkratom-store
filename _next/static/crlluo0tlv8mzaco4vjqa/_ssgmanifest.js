@@ -1,0 +1,1 @@
+{"id":"/_next/static/crlluo0tlv8mzaco4vjqa/_ssgmanifest.js","path":"/_next/static/crlluo0tlv8mzaco4vjqa/_ssgmanifest.js","sha":"011268d6627898dc2caac8b9678086cd9b9a7dfe","mime_type":"application/javascript","size":80,"site_id":"c7750b63-7c55-49c4-9094-2515e7dddf6a","deploy_id":"697d15fbcba0de7c701c5676"}
